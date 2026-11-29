@@ -1,0 +1,7 @@
+The Blue Hour 1920s Characters (6종: tux, fedora, trench, barman, gown_gloves, gown_bob)
+제작: Patch (blendi) - https://patch.gg/games/blendi/the-blue-hour
+소스 저장소: https://git.patch.gg/blendi/the-blue-hour.git
+라이선스: CC0 1.0 (저장소 LICENSE-ART에 캐릭터·릭·스틸 포즈를 CC0로 명시)
+표기: 선택 (optional)
+제작 방식: 제작자가 텍스트 프롬프트로 생성(개념 이미지 모델 + 이미지→3D 모델)한 뒤 수작업 정리(플랫 컬러 텍스처, Mixamo 이름 본, 손가락 추가, 웨이트 보정)
+주의: Mixamo 클립은 라이선스상 미포함. 각 GLB에는 게임이 쓰는 클립 이름의 스틸 포즈 10개가 들어 있고, rigs/에는 포즈 적용 전 릭(<id>-rig.glb)과 클립 길이 정보(clips.json)가 있음. Meshopt 압축(three.js MeshoptDecoder 필요).

@@ -1,0 +1,12 @@
+The Blue Hour Art Deco Props (5종)
+수정본 제작: Patch (blendi) - https://patch.gg/games/blendi/the-blue-hour (https://git.patch.gg/blendi/the-blue-hour.git)
+라이선스: CC BY 4.0 (원저작자 표기 필수)
+
+원본 (모두 Sketchfab, CC BY 4.0, Patch가 수정):
+- grand-piano.glb: "Grand Piano" by farhad.Guli - https://sketchfab.com/3d-models/grand-piano-371090c279ff4e77a59acdebc25b5892 (크기·다리 연장, 건반 모델링, 텍스처 제거)
+- alto-sax.glb: "Sax" by shakiller - https://sketchfab.com/3d-models/sax-f137c64c274d46ba8a7157450541ed0b (크기·방향·데시메이션, 텍스처 제거)
+- potted-palm.glb: "Free Dypsis Lutescens (Potted Palm)" by AllQuad - https://sketchfab.com/3d-models/free-dyspis-lutescens-potted-palm-92f75abd656049608248cf76a8c88136 (화분 교체, 잎 텍스처는 알파 실루엣용)
+- club-chair.glb: "Vintage Stylized Art Deco Low Poly Chair" by eccwng - https://sketchfab.com/3d-models/vintage-stylized-art-deco-low-poly-chair-f638ec2fd4104fd6bacac4c198f7a288 (패브릭·목재 분리, 텍스처 제거)
+- bar-stool.glb: "Bar Stool" by Saandy - https://sketchfab.com/3d-models/bar-stool-aaf556f40f634719bc80a331d2799e4f (크기, 하드웨어 제거, 텍스처 제거)
+
+표기 예: "Grand Piano by farhad.Guli [CC BY 4.0] via Sketchfab, modified by Patch (The Blue Hour)" (각 모델 동일)

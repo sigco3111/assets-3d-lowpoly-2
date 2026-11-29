@@ -1,0 +1,15 @@
+{
+ "name": "The Blue Hour 1920s Characters",
+ "slug": "blue-hour-1920s-characters",
+ "zip": "blue-hour-1920s-characters.zip",
+ "file": "release:pack-blue-hour-1920s-characters/blue-hour-1920s-characters.zip",
+ "author": "Patch (blendi)",
+ "url": "https://patch.gg/games/blendi/the-blue-hour",
+ "license": "CC0",
+ "attr": "optional: Patch (blendi), CC0",
+ "date": "2026-11-30",
+ "tags": "3d,character,rigged,1920s,artdeco,noir,patch",
+ "notes": "Patch 게임 전용 생성 캐릭터 6종(턱시도·페도라·트렌치·바텐더·가운 2종); AI 생성(개념 이미지+이미지→3D) 후 제작자 수작업 정리, 저장소 LICENSE-ART가 CC0 명시; Meshopt 압축(MeshoptDecoder 필요); Mixamo 클립은 재배포 불가라 미포함, 스틸 포즈 10개·릭·측정 meta 포함; 미리보기는 GLB 직접 렌더",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}

@@ -1,0 +1,5 @@
+Source: https://patch.gg/games/blendi/the-blue-hour (repo: https://git.patch.gg/blendi/the-blue-hour.git)
+License: CC0 1.0 (저장소 LICENSE-ART: 자체 아트 전체 CC0 명시)
+Checked: 2026-11-30 (저장소 LICENSE-ART, ASSETS.md 직접 확인)
+Quote: "Our own art in this repository is dedicated to the public domain under CC0 1.0 ... the six characters in src/assets/models/chars/"
+Note: Mixamo 클립·Sonniss 음원은 라이선스상 제외
