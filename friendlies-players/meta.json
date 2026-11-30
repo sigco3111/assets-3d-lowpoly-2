@@ -9,7 +9,7 @@
  "attr": "optional: Patch (blendi), CC0",
  "date": "2026-11-30",
  "tags": "3d,character,player,soccer,football,ai-generated,patch,segmented",
- "notes": "Friendlies 전용 생성 선수 6종(afro·tache·dreads·bucket·bolt·pony, GLB 6개, 각 16K tri); AI 생성(이미지 → Meshy 7.1) 후 몸·팔·다리 관절 단위로 분리, 관절 위치·얼굴 위치는 각 파일 extras; 흰색 부분은 게임에서 팀색으로 재채색, 얼굴·번호는 코드로 그림(미포함); 저장소 LICENSE-ART가 CC0 명시; 미리보기는 게임 타이틀 스틸",
- "preview": "preview.jpg",
+ "notes": "Friendlies 전용 생성 선수 6종(afro·tache·dreads·bucket·bolt·pony, GLB 6개, 각 16K tri); AI 생성(이미지 → Meshy 7.1) 후 몸·팔·다리 관절 단위로 분리, 관절 위치·얼굴 위치는 각 파일 extras; 흰색 부분은 게임에서 팀색으로 재채색, 얼굴·번호는 코드로 그림(미포함); 저장소 LICENSE-ART가 CC0 명시; 미리보기는 팩 GLB 직접 렌더(원작 게임 화면 아님)",
+ "preview": "2-preview.jpg",
  "kind": "3D 모델"
 }
