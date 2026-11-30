@@ -1,0 +1,6 @@
+Friendlies 브라질 골목 집·계단·식물
+제작자: Patch (blendi), AI 생성 후 제작자 정리
+출처: https://patch.gg/games/blendi/friendlies
+github.com/sigco3111/friendlies-ko (한글화 포크, 원작 Patch blendi/friendlies; 배포 사이트에서 받은 실제 파일, 저장소 LFS 원본 누락)
+라이선스: CC0 1.0
+표기: 선택 (Patch/blendi)

@@ -1,0 +1,15 @@
+{
+ "name": "Friendlies 브라질 골목 집·계단·식물 (36 GLB)",
+ "slug": "friendlies-favela-houses",
+ "zip": "friendlies-favela-houses.zip",
+ "file": "friendlies-favela-houses/friendlies-favela-houses.zip",
+ "author": "Patch (blendi)",
+ "url": "https://patch.gg/games/blendi/friendlies",
+ "license": "CC0",
+ "attr": "optional: Patch (blendi), CC0",
+ "date": "2026-11-30",
+ "tags": "3d,building,house,favela,brazil,stairs,tree,palm,ai-generated,patch,lod",
+ "notes": "Friendlies 전용 생성 건물 14종+계단+나무·야자·바나나(각 풀 22~27K tri와 -far 경량 1.2~2.5K tri, GLB 36개); AI 생성(Nano Banana 2.1 이미지 → Meshy 7.1 이미지→3D) 후 제작자가 크기·WebP 텍스처·meshopt 정리, 저장소 LICENSE-ART가 CC0 명시; Meshopt 압축(MeshoptDecoder 필요); 미리보기는 게임 타이틀 스틸(pitch.jpg 축소)",
+ "preview": "preview.jpg",
+ "kind": "3D 모델"
+}
