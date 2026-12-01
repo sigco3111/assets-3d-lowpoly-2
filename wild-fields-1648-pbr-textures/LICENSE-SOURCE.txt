@@ -1,0 +1,4 @@
+License source: Wild Fields 1648 repository CREDITS.md (https://github.com/0xInsiderhq/wild-fields-1648):
+"All 3D models and textures below are from Poly Haven and are released under CC0 (public domain). They were reduced in polygon count and texture size for the browser."
+Poly Haven license page: https://polyhaven.com/license (CC0). The game's own code is MIT (not included in this pack).
+Checked 2026-12-01.

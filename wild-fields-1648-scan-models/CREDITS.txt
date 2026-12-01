@@ -1,0 +1,5 @@
+All models CC0 1.0 by Poly Haven (https://polyhaven.com), reduced in polygon count and texture size by the Wild Fields 1648 author (0xInsiderhq):
+boulder_01, cannon_01, dead_tree_trunk, fern_02, namaqualand_boulder_02, rock_07, rock_moss_set_01, rock_moss_set_02, shrub_02, spinning_wheel_01, stone_01, tree_stump_01, tree_stump_02, wicker_basket_01, wine_barrel_01, wooden_barrels_01, wooden_bucket_01, wooden_crate_01, wooden_crate_02, wooden_ladder
+Each is at https://polyhaven.com/a/<name>.
+
+Collected from https://github.com/0xInsiderhq/wild-fields-1648 (assets/scan_pack.js + textures), converted to GLB on 2026-12-01.

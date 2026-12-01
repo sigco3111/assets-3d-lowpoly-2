@@ -1,0 +1,15 @@
+{
+ "name": "Wild Fields 1648 PBR 텍스처 6종 (지붕·벽·판자·돌·껍질·지면, 경량, CC0)",
+ "slug": "wild-fields-1648-pbr-textures",
+ "zip": "wild-fields-1648-pbr-textures.zip",
+ "file": "wild-fields-1648-pbr-textures/wild-fields-1648-pbr-textures.zip",
+ "author": "Poly Haven (경량화: 0xInsiderhq)",
+ "url": "https://github.com/0xInsiderhq/wild-fields-1648",
+ "license": "CC0 1.0",
+ "attr": "불필요 (CC0); Poly Haven 표기 권장",
+ "date": "2026-12-01",
+ "tags": "texture,pbr,thatch,plaster,planks,stone,bark,ground,terrain,medieval,rts,polyhaven,cc0,jpg",
+ "preview": "preview.jpg",
+ "kind": "텍스처",
+ "notes": "원작 CREDITS.md가 Poly Haven CC0 명시(2026-12-01 확인). 지붕·회벽·판자·돌·껍질 5세트(diff 1K/nor 512/arm 256)+지면 6타일 스트립. 파일별 원본 대응은 원작이 밝히지 않음"
+}

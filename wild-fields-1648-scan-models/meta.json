@@ -1,0 +1,15 @@
+{
+ "name": "Wild Fields 1648 Poly Haven 스캔 모델 20종 (44 메시, 경량 GLB, CC0)",
+ "slug": "wild-fields-1648-scan-models",
+ "zip": "wild-fields-1648-scan-models.zip",
+ "file": "wild-fields-1648-scan-models/wild-fields-1648-scan-models.zip",
+ "author": "Poly Haven (경량화: 0xInsiderhq)",
+ "url": "https://github.com/0xInsiderhq/wild-fields-1648",
+ "license": "CC0 1.0",
+ "attr": "불필요 (CC0); Poly Haven 표기 권장",
+ "date": "2026-12-01",
+ "tags": "3d,model,glb,scan,photogrammetry,rock,boulder,stump,fern,shrub,barrel,crate,cannon,props,rts,polyhaven,cc0",
+ "preview": "preview.png",
+ "kind": "3D 모델",
+ "notes": "원작 CREDITS.md가 Poly Haven CC0 명시(2026-12-01 확인). scan_pack.js 메시를 GLB로 변환(내장 JPG 텍스처); 폴리곤·텍스처 경량화판. 미리보기는 평균색 간이 렌더. shrub_02·rock_moss_set_01은 timberfall-nature-models와 중복 소스(경량판)"
+}
