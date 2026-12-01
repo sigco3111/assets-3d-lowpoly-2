@@ -1,0 +1,4 @@
+Source: https://opengameart.org/content/rob-8tt8-90s-themed-humanoid-robot
+License: CC0
+Checked: 2026-12-01 (GitHub Actions runner)
+Quote: : CC0 
