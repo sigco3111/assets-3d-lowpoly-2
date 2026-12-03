@@ -31,7 +31,7 @@ jobs:
                   if '=' in ln and not ln.startswith('#'):
                       k,v=ln.split('=',1); kv[k.strip()]=v.strip()
               return kv
-          ALLOW=re.compile(r'CC0|CC-BY(?![-\w])|MIT|GPL ?(?:2|3)|OGA-BY|Public Domain', re.I)
+          ALLOW=re.compile(r'CC0|CC-BY(?![-\w])|MIT|GPL ?(?:2|3)|OGA-BY|\bISC\b|OFL ?1\.1|Public Domain', re.I)
           BLOCK=re.compile(r'-NC|-ND|-SA|NonCommercial|NoDerivatives|ShareAlike', re.I)
           try:
               c=cfg(); src=c.get('source','opengameart'); mx=int(c.get('max_packs','3')); dry=c.get('dry_run','false').lower()=='true'
