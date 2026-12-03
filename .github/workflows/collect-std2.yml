@@ -31,7 +31,7 @@ jobs:
                   if '=' in ln and not ln.startswith('#'):
                       k,v=ln.split('=',1); kv[k.strip()]=v.strip()
               return kv
-          ALLOW=re.compile(r'CC0|CC-BY[ -]?(?:3\.0|4\.0)|\bMIT\b|GPL ?(?:2|3)|OGA-BY ?(?:3\.0|4\.0)', re.I)
+          ALLOW=re.compile(r'CC0|CC-BY[ -]?(?:3\.0|4\.0)|\bMIT\b|GPL ?(?:2|3)|OGA-BY ?(?:3\.0|4\.0)|\bISC\b|OFL ?1\.1', re.I)
           BLOCK=re.compile(r'-NC|-ND|-SA|NonCommercial|NoDerivatives|ShareAlike|CC-BY-NC', re.I)
           THREED=re.compile(r'\.(?:blend|fbx|obj|glb|gltf|dae)\b|3D Art|3D Model', re.I)
           try:
