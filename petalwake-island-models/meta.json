@@ -1,0 +1,14 @@
+{
+ "name": "Petalwake 섬 모델 팩 (GLB, MIT)",
+ "slug": "petalwake-island-models",
+ "zip": "petalwake-island-models.zip",
+ "author": "Jacob Miller",
+ "url": "https://github.com/king001gg/Windborne-Courier",
+ "license": "MIT",
+ "attr": "required (MIT): Copyright (c) 2026 Jacob Miller — 저작권·허가 고지 유지",
+ "date": "2026-12-04",
+ "tags": "3d,lowpoly,glb,lighthouse,tree,menhir,boulders,rider,island,ai-generated",
+ "notes": "등대·나무·바위·메뉴석·라이더(서기/타기) GLB 7종+json. AI 생성(Meshy meshy-7.1 이미지→3D, fal nano-banana-pro 컨셉)을 원작자가 가공 후 MIT로 공개. 원작자 플랜 미확인, 재배포·게임 사용 시 도구 약관 확인 필요. node로 로드 미검증",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
