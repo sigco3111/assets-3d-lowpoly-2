@@ -1,0 +1,6 @@
+Low-poly faceted clouds, set of 3
+제작자: Innerscene (3D Parts Library)
+출처: https://www.innerscene.com/tools/library/3d-parts/low-poly-faceted-clouds-set-of-3-02c1b377
+라이선스: CC0 1.0
+표기: 필수 아님 (권장: Innerscene)
+원본 GLB, 변환본 OBJ 3개(cloud1-3.obj, 테라 드릴 프로젝트에서 변환)
