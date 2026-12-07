@@ -1,0 +1,4 @@
+Source: https://github.com/nanha0130/maple-run-fable
+License: MIT
+Checked: 2026-12-08 (upstream LICENSE: Copyright (c) 2026 Maple Run authors)
+ASSETS.md: public/models/train.glb 'MIT, like the code'

@@ -1,0 +1,14 @@
+{
+ "name": "Maple Run 열차 칸 3D 모델 (GLB)",
+ "slug": "maple-run-train-car",
+ "zip": "maple-run-train-car.zip",
+ "file": "maple-run-train-car/maple-run-train-car.zip",
+ "author": "Maple Run authors (nanha0130)",
+ "url": "https://github.com/nanha0130/maple-run-fable",
+ "license": "MIT",
+ "date": "2026-12-08",
+ "tags": "3d,model,train,railway,vehicle,glb,vertex-color,blender",
+ "preview": "preview.jpg",
+ "kind": "3D 모델",
+ "desc": "Blender 스크립트로 만든 열차 칸 GLB 1개(메시 1개, 프리미티브 10개; 버텍스 컬러·재질 이름 포함)."
+}

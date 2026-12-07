@@ -1,0 +1,6 @@
+Maple Run 열차 칸 3D 모델 (GLB)
+
+Original: maple-run-fable by Maple Run authors (nanha0130)
+https://github.com/nanha0130/maple-run-fable (MIT, Copyright (c) 2026 Maple Run authors)
+Upstream LICENSE applies and is included as LICENSE.txt.
+Extracted via the maple-run-fable-ko fork (https://github.com/sigco3111/maple-run-fable-ko).
