@@ -179,3 +179,19 @@
 - 파일: `dont-look-away-textures/dont-look-away-textures.zip`
 - 제작: Rob Tuytel, Dimitrios Savva (Poly Haven) / 라이선스: CC0 1.0 / 원본: https://patch.gg/games/blendi/dont-look-away
 - 비고: Poly Haven CC0: Medieval Blocks 05·Medieval Wall 01(Rob Tuytel) color·normal·roughness JPG 6장과 Worn Planks(Dimitrios Savva) basecolor·normal·roughness WebP 3장
+
+### Open Characters 경량 캐릭터 17벌 (CC0, 모션 16종)
+- 파일: [릴리스 open-characters-light 첨부 17조각](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/tag/open-characters-light) (벌당 zip 하나, 합계 348MB)
+- 제작: ammosu / 라이선스: CC0 1.0 (Walk 모션 CC BY 4.0 표기, Wave 모션 MIT 고지 유지) / 원본: https://github.com/ammosu/open-characters
+
+### PlayCanvas 엔진 한국어판 예제 3D 모델 27종 (CC BY 4.0)
+- 파일: [릴리스 playcanvas-example-models-ccby 첨부](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/playcanvas-example-models-ccby/playcanvas-example-models-ccby.zip) (150MB, GLB 27 + 모델별 크레딧)
+- 제작: PlayCanvas 예제 원작자들 / 라이선스: CC BY 4.0 (모델별 .txt 표기 필수) / 원본: https://github.com/sigco3111/playcanvas-engine-ko
+
+### PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 3종 (CC BY 4.0)
+- 파일: [릴리스 playcanvas-example-splats 첨부](https://github.com/sigco3111/assets-3d-lowpoly-2/releases/download/playcanvas-example-splats/playcanvas-example-splats.zip) (52MB)
+- 제작: Stephane Agullo, scbenoit / 라이선스: CC BY 4.0 / 원본: https://github.com/sigco3111/playcanvas-engine-ko
+
+### three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차)
+- 파일: `threejs-ko-original-3d.zip` (동물 GLB 4 + 조각 2 + 풍차 OBJ 세트)
+- 제작: sigco3111 (생성: Instinct) / 라이선스: 자체 제작, 조건 없이 사용 가능 / 원본: https://github.com/sigco3111/three.js-ko
