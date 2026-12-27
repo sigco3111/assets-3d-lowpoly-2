@@ -1,0 +1,10 @@
+PlayCanvas 엔진 한국어판 예제 가우시안 스플랫 (CC BY 4.0)
+======================================================
+출처: https://github.com/playcanvas/engine (examples/assets/splats)
+한국어판: https://github.com/sigco3111/playcanvas-engine-ko
+
+apartment.sog          - "SA3D_R&D_XP47" by Stephane Agullo (https://sa3d.fr), https://superspl.at/view?id=cdcec084, CC BY 4.0
+knock-community-hall.sog - "Knock Community Hall" by scbenoit (https://superspl.at/user?id=scbenoit), https://superspl.at/scene/0ff2e6dc, CC BY 4.0
+playbot/               - "PLAYBOT" by Stephane Agullo (https://sa3d.fr), https://superspl.at/view?id=ee6d8bc4, CC BY 4.0
+
+수집: 2026-12-28, sigco3111 (Instinct)

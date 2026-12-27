@@ -1,0 +1,8 @@
+PlayCanvas 엔진 한국어판 예제 3D 모델 (CC BY 4.0)
+==============================================
+출처: https://github.com/playcanvas/engine (examples/assets/models, examples/assets/vat)
+한국어판: https://github.com/sigco3111/playcanvas-engine-ko
+수집: 2026-12-28, sigco3111 (Instinct)
+
+모델별 저작자·원본·변경 내역은 같은 폴더의 <모델>.txt 파일에 원문 그대로 들어 있습니다.
+라이선스는 모두 CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) 이며, 사용 시 저작자 표기가 필요합니다.

@@ -1,0 +1,40 @@
+Open Characters - light versions
+https://github.com/ammosu/open-characters/tree/main/light
+
+Models, textures, rig fitting and all motions not listed below: CC0 1.0
+  https://creativecommons.org/publicdomain/zero/1.0/
+  Body, rig, eyes, base skin and face shapes start from MakeHuman core assets (CC0).
+  Some fabrics start from Poly Haven scans (CC0).
+  Face textures come from AI-generated reference pictures (Google Gemini);
+  CC0 to the extent we hold rights. All characters are fictional.
+
+Motion "Walk": credit required
+  Adapted from The 100STYLE Dataset - Ian Mason
+  https://zenodo.org/records/8127870
+  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Changes: cut to one loop, fitted to each character, pace and posture changed.
+
+Motion "Wave": keep the notice below
+  Adapted from Handcraft, https://github.com/kevintngo/handcraft
+
+MIT License
+
+Copyright (c) 2026 Kevin Ngo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

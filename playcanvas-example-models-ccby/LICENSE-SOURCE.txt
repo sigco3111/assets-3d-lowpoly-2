@@ -1,0 +1,5 @@
+라이선스: CC BY 4.0 (모델 27종, 표기 필수)
+- 표기: 각 모델의 .txt 파일에 있는 저작자·출처·변경 내역을 게임의 크레딧에 남겨 주세요.
+- 상업적 사용·수정·재배포: 허용
+- 제외: apartment(CC BY-NC 4.0), stanford-dragon(연구용), fps-map(원작 게임 IP), 크레딧 미표기 모델
+출처: playcanvas/engine examples/assets → sigco3111/playcanvas-engine-ko, 2026-12-28 수집.

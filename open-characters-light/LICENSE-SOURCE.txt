@@ -1,0 +1,6 @@
+라이선스: CC0 1.0 (모델·텍스처·그림) / Walk 모션 CC BY 4.0 (Ian Mason, The 100STYLE Dataset) / Wave 모션 MIT (Kevin Ngo, Handcraft)
+- CC0: 상업적 사용·수정·재배포 자유, 표기 불필요
+- Walk: 출처 표기 필요 — "Walk motion adapted from The 100STYLE Dataset by Ian Mason (CC BY 4.0)"
+- Wave: MIT 고지 유지 — CREDITS.txt의 MIT 전문을 함께 배포
+- 얼굴 텍스처: AI 생성(Google Gemini). ML 학습 용도 금지.
+출처: https://github.com/ammosu/open-characters (light-v1.0 릴리스), 2026-12-28 수집.

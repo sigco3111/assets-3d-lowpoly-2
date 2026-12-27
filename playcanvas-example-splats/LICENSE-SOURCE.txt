@@ -1,0 +1,4 @@
+라이선스: CC BY 4.0 (스플랫 3종, 표기 필수)
+- 표기: 저작자 + superspl.at 원본 링크 (각 .txt 파일 참고)
+- 상업적 사용·수정·재배포: 허용 / 제외: CC BY-NC인 saint-germain-villas, 크레딧 없는 항목
+출처: playcanvas/engine examples/assets/splats → sigco3111/playcanvas-engine-ko, 2026-12-28 수집.
