@@ -1,0 +1,14 @@
+three.js 한국어판 자체 제작 3D 자산
+=================================
+
+제작: sigco3111 (생성: Instinct)
+원본 위치: https://github.com/sigco3111/three.js-ko
+ - examples/models/gltf/ko-animals/ (Flamingo, Horse, Parrot, Stork)
+ - examples/models/ko-sculptures/ (CeramicBeacon.glb, RibbonColumn100k.ply)
+ - manual/examples/resources/models/ko-demo-mill/ (windmill.obj, windmill-fixed.mtl, windmill_diffuse/normal/spec.jpg)
+
+원본 three.js 예제가 쓰던 외부 모델(Mirada·ROME 동물, 네페르티티 흉상, 스탠퍼드 Lucy, Roger Gerzner 풍차)은
+이 자산들의 생성에 쓰이지 않았습니다. 자세한 경위는 원본 저장소의 files/ko/replacement-art.md 에 있습니다.
+
+라이선스: 자체 제작, 조건 없이 사용 가능. 표기 불필요. 상업적 사용·수정·재배포 허용.
+          (독점 권리를 보장하는 문서는 아닙니다.)
