@@ -1,0 +1,15 @@
+{
+ "name": "물 위의 모든 색 캐릭터 9종 (GLB, 뼈대 포함, AI 생성)",
+ "slug": "every-color-overboard-characters",
+ "zip": "every-color-overboard-characters.zip",
+ "file": "every-color-overboard-characters/every-color-overboard-characters.zip",
+ "author": "nearbycoder",
+ "url": "https://github.com/nearbycoder/every-color-overboard",
+ "license": "CC-BY 4.0",
+ "attr": "required: \"Every Color Overboard by nearbycoder\" + https://github.com/nearbycoder/every-color-overboard (CC BY 4.0)",
+ "date": "2026-12-28",
+ "tags": "3d,character,glb,rigged,skinned,humanoid,folk,villager,ai-generated,clay,stylized,cc-by-4.0",
+ "notes": "**라이선스: CC BY 4.0** (원작 LICENSE-MEDIA). 크레딧 \"Every Color Overboard by nearbycoder\"와 원본 저장소 링크를 표기하면 상업적 사용·수정·재배포가 가능합니다. 모델은 원작자가 Claude Code로 만든 AI 생성물입니다.",
+ "preview": "preview.png",
+ "kind": "3D 캐릭터"
+}

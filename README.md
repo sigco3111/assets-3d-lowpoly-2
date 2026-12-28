@@ -195,3 +195,9 @@
 ### three.js 한국어판 자체 제작 3D 자산 (동물 4·조각 2·풍차)
 - 파일: `threejs-ko-original-3d.zip` (동물 GLB 4 + 조각 2 + 풍차 OBJ 세트)
 - 제작: sigco3111 (생성: Instinct) / 라이선스: 자체 제작, 조건 없이 사용 가능 / 원본: https://github.com/sigco3111/three.js-ko
+
+### 물 위의 모든 색 캐릭터 9종 (GLB, 뼈대 포함, AI 생성)
+![물 위의 모든 색 캐릭터 미리보기](every-color-overboard-characters/preview.png)
+- 파일: `every-color-overboard-characters/every-color-overboard-characters.zip` (4.2MB, GLB 9개: 성인 5명 + 배경 주민 4명, 뼈대 20~30개·스키닝)
+- 제작: nearbycoder / 라이선스: CC BY 4.0 (표기 필수) / 원본: https://github.com/nearbycoder/every-color-overboard
+- 비고: 원작 자체 압축 포맷(.bin)을 표준 GLB 2.0으로 변환(위치·노멀·UV·스킨 가중치·역바인드 행렬). 재질·텍스처·애니메이션 클립은 없음. three.js GLTFLoader 렌더 확인 2026-12-28
